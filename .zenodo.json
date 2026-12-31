@@ -1,0 +1,24 @@
+{
+  "title": "Permutation Array Lower-Bound Records M(n, n - 1)",
+  "description": "Thirteen explicit permutation arrays establishing improved lower bounds on M(n, n - 1), standalone Lean 4.36.0 kernel proofs for M(52, 51) >= 343 and M(66, 65) >= 512, a self-contained mathematical proof of two infinite-family prime-power lower bounds (M(q^2 + 2, q^2 + 1) >= q(q^2 - 1) + 12 for q >= 13 and M(q^2 + 3, q^2 + 2) >= q(q^2 - 1) + 9 for q >= 11), and clean-room C++20 and Python verifiers.",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "version": "v1.0.1",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "keywords": [
+    "permutation arrays",
+    "Hamming distance",
+    "coding theory",
+    "finite fields",
+    "Lean 4",
+    "formal verification"
+  ]
+}
